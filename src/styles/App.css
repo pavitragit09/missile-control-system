@@ -1,0 +1,360 @@
+/* App.css - Clean Professional Version */
+.app {
+  height: 100vh;
+  display: flex;
+  background: #0a0a0f;
+  color: #ffffff;
+  font-family: 'Consolas', 'Courier New', monospace;
+}
+
+/* Canvas Container - Left Side */
+.canvas-container {
+  flex: 1;
+  position: relative;
+  background: #000000;
+  border-right: 1px solid #333333;
+}
+
+/* Command Panel - Right Side */
+.command-panel {
+  width: 400px;
+  background: #1a1a1a;
+  border-left: 1px solid #333333;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+/* System Header */
+.system-header {
+  padding: 20px;
+  border-bottom: 1px solid #333333;
+}
+
+.system-header h2 {
+  color: #ffffff;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 18px;
+  font-weight: normal;
+  margin: 0;
+}
+
+/* Specifications */
+.specifications {
+  padding: 20px;
+  border-bottom: 1px solid #333333;
+}
+
+.specifications h3 {
+  color: #ffffff;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 16px;
+  font-weight: normal;
+  margin: 0 0 15px 0;
+}
+
+.spec-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.spec-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #222222;
+}
+
+.spec-item:last-child {
+  border-bottom: none;
+}
+
+.spec-label {
+  color: #cccccc;
+  font-size: 12px;
+}
+
+.spec-value {
+  color: #ffffff;
+  font-size: 12px;
+  text-align: right;
+}
+
+/* Voice Control */
+.voice-control {
+  padding: 20px;
+  border-bottom: 1px solid #333333;
+}
+
+.voice-control h3 {
+  color: #ffffff;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 16px;
+  font-weight: normal;
+  margin: 0 0 15px 0;
+}
+
+.voice-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.voice-button {
+  background: #000000;
+  border: 1px solid #333333;
+  color: #ffffff;
+  padding: 8px 16px;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 0;
+  transition: background-color 0.3s;
+}
+
+.voice-button:hover {
+  background: #333333;
+}
+
+.voice-button.listening {
+  background: #ffffff;
+  color: #000000;
+}
+
+.execute-voice-button {
+  background: #ffffff;
+  color: #000000;
+  border: 1px solid #333333;
+}
+
+.execute-voice-button:hover {
+  background: #cccccc;
+}
+
+.voice-transcript {
+  background: #000000;
+  border: 1px solid #333333;
+  color: #00ff00;
+  padding: 10px;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.final-command {
+  background: #111111;
+  border: 1px solid #333333;
+  color: #00ff00;
+  padding: 10px;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.listening-note,
+.execute-note {
+  color: #888888;
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+/* Mission Command */
+.mission-command {
+  padding: 20px;
+  border-bottom: 1px solid #333333;
+}
+
+.mission-command h3 {
+  color: #ffffff;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 16px;
+  font-weight: normal;
+  margin: 0 0 15px 0;
+}
+
+.command-input-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.command-input {
+  flex: 1;
+  background: #000000;
+  border: 1px solid #333333;
+  color: #ffffff;
+  padding: 10px;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 12px;
+  outline: none;
+}
+
+.command-input:focus {
+  border-color: #555555;
+}
+
+.command-input::placeholder {
+  color: #666666;
+}
+
+.execute-button {
+  background: #ffffff;
+  border: 1px solid #333333;
+  color: #000000;
+  padding: 10px 20px;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 0;
+}
+
+.execute-button:hover {
+  background: #cccccc;
+}
+
+/* Sample Commands */
+.sample-commands {
+  margin-top: 15px;
+}
+
+.sample-commands h4 {
+  color: #ffffff;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 14px;
+  font-weight: normal;
+  margin: 0 0 10px 0;
+}
+
+.command-samples {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.command-samples div {
+  background: #111111;
+  border: 1px solid #333333;
+  color: #cccccc;
+  padding: 8px 12px;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 11px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.command-samples div:hover {
+  background: #333333;
+  color: #ffffff;
+}
+
+/* Command History */
+.command-history {
+  padding: 20px;
+  flex: 1;
+}
+
+.command-history h3 {
+  color: #ffffff;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 16px;
+  font-weight: normal;
+  margin: 0 0 15px 0;
+}
+
+.history-list {
+  background: #000000;
+  border: 1px solid #333333;
+  padding: 10px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.history-entry {
+  display: flex;
+  align-items: flex-start;
+  padding: 5px 0;
+  border-bottom: 1px solid #222222;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 11px;
+}
+
+.history-entry:last-child {
+  border-bottom: none;
+}
+
+.timestamp {
+  color: #888888;
+  min-width: 80px;
+  margin-right: 10px;
+}
+
+.command-text {
+  color: #ffffff;
+  flex: 1;
+}
+
+.anomaly-flag {
+  color: #ff0000;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.history-entry.anomaly {
+  background-color: #220000;
+}
+
+/* Anomaly Alert */
+.anomaly-alert {
+  background: #ff0000;
+  color: #ffffff;
+  padding: 15px;
+  margin: 20px;
+  font-family: 'Consolas', 'Courier New', monospace;
+  border: 1px solid #ff0000;
+}
+
+.anomaly-alert h3 {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.anomaly-alert p {
+  margin: 0;
+  font-size: 12px;
+}
+
+/* Scrollbar */
+.history-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.history-list::-webkit-scrollbar-track {
+  background: #111111;
+}
+
+.history-list::-webkit-scrollbar-thumb {
+  background: #333333;
+}
+
+.history-list::-webkit-scrollbar-thumb:hover {
+  background: #555555;
+}
+
+.command-panel::-webkit-scrollbar {
+  width: 8px;
+}
+
+.command-panel::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+.command-panel::-webkit-scrollbar-thumb {
+  background: #333333;
+}
+
+.command-panel::-webkit-scrollbar-thumb:hover {
+  background: #555555;
+}
